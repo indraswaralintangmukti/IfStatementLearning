@@ -26,7 +26,7 @@ int tambah() {
 void tampil() {
     cout << "Hasil : " << tambah() << endl;
 }
-
+// ini adalah main
 int main() {
     inputNilai(); 
     tampil();     

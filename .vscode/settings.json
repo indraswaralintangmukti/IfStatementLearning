@@ -1,0 +1,9 @@
+{
+    "C_Cpp.default.compilerPath": "c:\\msys64\\ucrt64\\bin\\g++.exe",
+    "terminal.integrated.env.windows": {
+        "PATH": "${env:PATH};c:\\msys64\\ucrt64\\bin"
+    },
+    "code-runner.executorMap": {
+        "cpp": "\"c:\\msys64\\ucrt64\\bin\\g++.exe\" $fileName -o $fileNameWithoutExt.exe && .\\$fileNameWithoutExt.exe"
+    }
+}
